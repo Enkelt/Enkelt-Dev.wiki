@@ -1,0 +1,3 @@
+Enkelt-projektet skapades i december 2018 av Edvard Busck-Nielsen. Projektet var urprungligen hans bidrag i tävlingen TekNatur. Tävlingen hölls i Februari 2019 och projektet vann första pris i tävlingen.
+
+Efter tävlingen fortsatte Edvard att arbeta på projektet. Sommaren 2019 skrevs i praktiken hela projektet om från början och språket övergick från att vara tolkat (interpreterat) till att vara ett transpilerat programmeringsspråk. Under sommaren/hösten 2019 fick Edvard också hjälp av Morgan Williams som b.la. implementerade importeringsfunktionen. Version 3.0 publicerades i slutet av Augusti 2019.
