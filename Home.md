@@ -1,0 +1,4 @@
+Enkelt är världens första svenskspråkiga programmeringsspråk. och det perfekta valet för programmeringsundervisning på svenska.
+
+## Introduktion
+Enkelt är ett programmeringsspråk som till 100% fungerar på svenenska, det betyder att alla nyckelord, funktionsnamn, etc... är på svenska. Enkelt är det enda programmeringsspråket i världen som är skrivet och på svenska, det finns språk som fungerar visuellt (som scratch) med det är inte samma sak. Enkelt är det perfekta valet då man vill undervisa programmering på svenska. Tanken bakom programmeringssundervisning är att lära ut koncepten inom programmering och inte specifikt ett programmeringsspråk, då fungerar Enkelt absolut bäst. Enkelt ger en realistisk bild av hur programmering fungerar och eftersom språket fungerar på samma sätt som andra programmeringsspråk som t.ex
