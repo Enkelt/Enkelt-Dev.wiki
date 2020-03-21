@@ -1,6 +1,6 @@
 During development, a few different terms are used when describing features of Enkelt. These functionalities need to have English names here is a list of translations:
 
-_### In quotes is the Swedish name, and the English translations are after the arrows (->)_
+### _In quotes is the Swedish name, and the English translations are after the arrows (->)_
 
 - "Bibliotek" -> Library
 - "Utökning" -> Extension
