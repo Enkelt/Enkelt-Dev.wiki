@@ -5,5 +5,6 @@ During development, a few different terms are used when describing features of E
 - "Bibliotek" -> Library
 - "Utökning" -> Extension
 - "Lexikon" -> dict/dictionary
+- "Pilfunktion" -> Lambda
 
 ### This file will need to be updated over time.
