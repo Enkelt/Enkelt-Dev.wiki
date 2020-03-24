@@ -1,13 +1,13 @@
-Website: https://enkelt.io
+Webbsida: https://enkelt.io
 
-Web editor: https://redigerare.enkelt.io
+Webbredigeraren: https://redigerare.enkelt.io
 
-Libraries: https://bibliotek.enkelt.io
+Bibliotek: https://bibliotek.enkelt.io
 
-Enkelt GitHub repository: https://github.com/Enkelt/Enkelt
+Enkelt-projektet på GitHub: https://github.com/Enkelt/Enkelt
 
-The Enkelt organization on GitHub: https://github.com/Enkelt
+Enkekt-organisationen på GitHub: https://github.com/Enkelt
 
-Enkelt development GitHub repository: https://github.com/Enkelt/Enkelt-Dev
+Enkelt-utveckling på GitHub: https://github.com/Enkelt/Enkelt-Dev
 
-Email: kontakt@enkelt.io
+E-post: kontakt@enkelt.io
